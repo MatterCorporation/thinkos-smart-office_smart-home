@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smart home — ThinkLid widget for the kitchen hub</title>
+<link rel="icon" href="assets/matter-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:#205C40}a:hover{color:#163F2C}
+h1,h2,h3{font-family:Poppins,sans-serif;margin:0;letter-spacing:-0.01em;font-weight:600;color:#205C40}
+p{margin:0}
+</style>
+
+<style>html{scroll-behavior:smooth}img{max-width:100%}</style>
+</head>
+<body>
+<div style="font-family: Poppins, sans-serif; color: #1F2326; background: #FFFFFF; min-height: 100vh">
+
+<header style="max-width: 1240px; margin: 0 auto; padding: 22px 32px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
+  <a href="index.html" style="display: flex; align-items: center; gap: 12px; text-decoration: none">
+    <img src="assets/matter-logo.png" alt="Matter — home" style="height: 34px; width: auto; display: block">
+    <span style="font-size: 13px; color: #53565A; border: 1px solid #C9D6CC; border-radius: 999px; padding: 4px 10px">ThinkOS</span>
+  </a>
+  <nav style="display: flex; flex-wrap: wrap; gap: 26px; align-items: center; font-size: 15px">
+    <a href="index.html" style="color: #53565A; text-decoration: none">Overview</a>
+    <a href="smart-home.html" style="color: #205C40; text-decoration: none; font-weight: 600">Smart home</a>
+    <span style="color: #8A8D90">Smart office · soon</span>
+    <a href="#talk" style="border: 1px solid #53565A; color: #1F2326; text-decoration: none; padding: 10px 18px; border-radius: 999px; font-weight: 500">Get in touch</a>
+  </nav>
+</header>
+
+<div style="padding: 0 16px">
+<section style="background: #205C40; color: #FFFFFF; border-radius: 28px; max-width: 1376px; margin: 0 auto; box-sizing: border-box">
+  <div style="max-width: 1240px; margin: 0 auto; padding: 80px 32px 88px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
+    <div style="flex: 999 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+      <span style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #BFE3B4">ThinkOS Home · ThinkLid widget</span>
+      <h1 style="font-size: clamp(46px, 6vw, 80px); line-height: 1.03; font-weight: 700; color: #FFFFFF">Is it bin night<span style="color: #43B02A">?</span></h1>
+      <p style="font-size: 19px; line-height: 1.6; color: #DCEDDF; max-width: 560px">One glance at the hub in the kitchen tells you which bins go out and how full they are. Nobody has to open an app: the tile is the reminder.</p>
+      <div style="display: flex; flex-wrap: wrap; gap: 12px">
+        <a href="#states" style="background: #FFFFFF; color: #205C40; text-decoration: none; padding: 15px 24px; border-radius: 999px; font-weight: 600">See how it works</a>
+        <a href="#reward" style="border: 1px solid #FFFFFF; color: #FFFFFF; text-decoration: none; padding: 14px 24px; border-radius: 999px; font-weight: 500">The A$100 reward</a>
+      </div>
+    </div>
+    <div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 14px">
+      <div style="width: 100%; max-width: 460px; container-type: inline-size; display: flex; flex-direction: column; align-items: center">
+        <div style="position: relative; z-index: 1; width: 100%; aspect-ratio: 478 / 474; box-sizing: border-box; border-radius: 19.5% / 19.7%; padding: 1.3%; background: linear-gradient(150deg, #F1EEEA 0%, #D6D1CC 55%, #C4BFBA 100%); box-shadow: 0 24px 50px rgba(0,0,0,0.28)">
+          <div style="position: relative; width: 100%; height: 100%; box-sizing: border-box; border-radius: 18.4% / 18.6%; padding: 5.3%; background: #050505">
+            <span style="position: absolute; top: 2.2%; left: 50%; width: 1.3%; aspect-ratio: 1; margin-left: -0.65%; border-radius: 50%; background: #1C2226"></span>
+            <div style="width: 100%; height: 100%; box-sizing: border-box; border-radius: 13.5%; background: #F2F2F4; overflow: hidden; padding: 4.6cqw 5cqw; display: flex; flex-direction: column; gap: 2.1cqw">
+              <div style="display: flex; align-items: center; justify-content: space-between">
+                <span style="font-size: 7.6cqw; font-weight: 700; color: #1D1D1F; letter-spacing: -0.02em">My Bins</span>
+                <img src="assets/matter-logo.png" alt="" aria-hidden="true" style="height: 3.6cqw; width: auto; display: block">
+              </div>
+              <div style="display: flex; gap: 1.6cqw">
+                
+                  <span style="flex: 1; background: #FFFFFF; border-radius: 99px; padding: 1.6cqw 0; display: flex; align-items: center; justify-content: center; gap: 1.2cqw; font-size: 2.9cqw; font-weight: 600; color: #1D1D1F"><span style="width: 1.6cqw; height: 1.6cqw; border-radius: 50%; background: #43B02A"></span>General 71%</span>
+                
+                  <span style="flex: 1; background: #FFFFFF; border-radius: 99px; padding: 1.6cqw 0; display: flex; align-items: center; justify-content: center; gap: 1.2cqw; font-size: 2.9cqw; font-weight: 600; color: #8A5300"><span style="width: 1.6cqw; height: 1.6cqw; border-radius: 50%; background: #F19E21"></span>Recycle 88%</span>
+                
+                  <span style="flex: 1; background: #FFFFFF; border-radius: 99px; padding: 1.6cqw 0; display: flex; align-items: center; justify-content: center; gap: 1.2cqw; font-size: 2.9cqw; font-weight: 600; color: #1D1D1F"><span style="width: 1.6cqw; height: 1.6cqw; border-radius: 50%; background: #43B02A"></span>FOGO 46%</span>
+                
+              </div>
+              <div style="background: #205C40; border-radius: 4.2cqw; padding: 4cqw 4.4cqw; display: flex; flex-direction: column; gap: 0.6cqw">
+                <span style="font-size: 2.5cqw; font-weight: 600; letter-spacing: 0.12em; color: #BFE3B4; display: flex; align-items: center; gap: 1.2cqw"><span style="width: 1.5cqw; height: 1.5cqw; border-radius: 50%; background: #43B02A"></span>BIN NIGHT</span>
+                <span style="font-size: 7.4cqw; font-weight: 700; line-height: 1.1; color: #FFFFFF">Tonight</span>
+                <span style="font-size: 3.1cqw; color: #DCEDDF">Put out General + FOGO</span>
+              </div>
+              <span style="font-size: 3.3cqw; font-weight: 600; color: #1D1D1F">Up next ›</span>
+              <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2cqw">
+                <div style="background: #FFFFFF; border-radius: 3.4cqw; padding: 2.8cqw 3.2cqw; display: flex; flex-direction: column; gap: 0.3cqw">
+                  <span style="font-size: 2.5cqw; color: #6E6E73">Collection</span>
+                  <span style="font-size: 3.4cqw; font-weight: 700; color: #1D1D1F">Thursday</span>
+                  <span style="font-size: 2.5cqw; color: #6E6E73">Recycle · 88% full</span>
+                </div>
+                <div style="background: #FFFFFF; border-radius: 3.4cqw; padding: 2.8cqw 3.2cqw; display: flex; flex-direction: column; gap: 0.3cqw">
+                  <span style="font-size: 2.5cqw; color: #6E6E73">Credit kept</span>
+                  <span style="font-size: 3.4cqw; font-weight: 700; color: #205C40">A$[__]</span>
+                  <span style="font-size: 2.5cqw; color: #6E6E73">of A$100</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <img src="assets/homeview-speaker.png" alt="" aria-hidden="true" style="width: 52.7%; height: auto; display: block; margin-top: -0.4%; border-radius: 0 0 9% 9% / 0 0 22% 22%">
+      </div>
+      <span style="font-size: 12px; color: #BFE3B4">Mock-up · sample data</span>
+    </div>
+  </div>
+</section>
+</div>
+
+<section id="states" style="max-width: 1240px; margin: 0 auto; padding: 104px 32px 96px; display: flex; flex-direction: column; gap: 44px">
+  <div style="display: flex; flex-direction: column; gap: 14px; max-width: 760px">
+    <span style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #205C40">One small widget</span>
+    <h2 style="font-size: 42px; line-height: 1.12; font-weight: 700; color: #53565A">Four states<span style="color: #43B02A">.</span> No app to open<span style="color: #43B02A">.</span></h2>
+    <p style="font-size: 18px; line-height: 1.6; color: #53565A">Think Lid sensors on each bin feed ThinkOS, and the widget changes with the week: from a quiet reminder, to bin night, to bring them in.</p>
+  </div>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px">
+    
+      <div style="display: flex; flex-direction: column; gap: 16px">
+        <div style="background: #FFFFFF; border: 1px solid #DCE5DE; border-radius: 22px; padding: 20px; display: flex; flex-direction: column; gap: 4px; min-height: 230px; box-sizing: border-box">
+          <span style="font-size: 11px; font-weight: 600; letter-spacing: 0.1em; color: #205C40; display: flex; align-items: center; gap: 6px"><span style="width: 6px; height: 6px; border-radius: 50%; background: #43B02A"></span>NEXT COLLECTION</span>
+          <span style="font-size: 30px; font-weight: 700; line-height: 1.15; color: #1F2326">Thursday</span>
+          <span style="font-size: 13px; line-height: 1.4; color: #53565A">General + FOGO · in 3 days</span>
+          <div style="display: flex; flex-direction: column; gap: 8px; margin-top: auto; padding-top: 16px">
+            
+              <div style="display: flex; align-items: center; gap: 8px; font-size: 12px">
+                <span style="width: 56px; font-weight: 500; color: #1F2326">General</span>
+                <span style="flex: 1; height: 5px; border-radius: 3px; background: #E6EBE7; display: block; overflow: hidden"><span style="display: block; height: 5px; border-radius: 3px; width: 62%; background: #205C40"></span></span>
+                <span style="width: 32px; text-align: right; font-weight: 600; color: #1F2326">62%</span>
+              </div>
+            
+              <div style="display: flex; align-items: center; gap: 8px; font-size: 12px">
+                <span style="width: 56px; font-weight: 500; color: #8A5300">Recycle</span>
+                <span style="flex: 1; height: 5px; border-radius: 3px; background: #E6EBE7; display: block; overflow: hidden"><span style="display: block; height: 5px; border-radius: 3px; width: 88%; background: #F19E21"></span></span>
+                <span style="width: 32px; text-align: right; font-weight: 600; color: #8A5300">88%</span>
+              </div>
+            
+              <div style="display: flex; align-items: center; gap: 8px; font-size: 12px">
+                <span style="width: 56px; font-weight: 500; color: #1F2326">FOGO</span>
+                <span style="flex: 1; height: 5px; border-radius: 3px; background: #E6EBE7; display: block; overflow: hidden"><span style="display: block; height: 5px; border-radius: 3px; width: 35%; background: #205C40"></span></span>
+                <span style="width: 32px; text-align: right; font-weight: 600; color: #1F2326">35%</span>
+              </div>
+            
+          </div>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 6px; padding: 0 4px">
+          <h3 style="font-size: 18px; color: #1F2326">Most days</h3>
+          <p style="font-size: 14px; line-height: 1.55; color: #53565A">The next collection day and the bins it covers. A bin at 85% or more turns amber, even when it is not due.</p>
+        </div>
+      </div>
+    
+      <div style="display: flex; flex-direction: column; gap: 16px">
+        <div style="background: #205C40; border: 1px solid #205C40; border-radius: 22px; padding: 20px; display: flex; flex-direction: column; gap: 4px; min-height: 230px; box-sizing: border-box">
+          <span style="font-size: 11px; font-weight: 600; letter-spacing: 0.1em; color: #BFE3B4; display: flex; align-items: center; gap: 6px"><span style="width: 6px; height: 6px; border-radius: 50%; background: #43B02A"></span>BIN NIGHT</span>
+          <span style="font-size: 30px; font-weight: 700; line-height: 1.15; color: #FFFFFF">Tonight</span>
+          <span style="font-size: 13px; line-height: 1.4; color: #DCEDDF">Put out General + FOGO</span>
+          <div style="display: flex; flex-direction: column; gap: 8px; margin-top: auto; padding-top: 16px">
+            
+              <div style="display: flex; align-items: center; gap: 8px; font-size: 12px">
+                <span style="width: 56px; font-weight: 500; color: #FFFFFF">General</span>
+                <span style="flex: 1; height: 5px; border-radius: 3px; background: rgba(255,255,255,0.22); display: block; overflow: hidden"><span style="display: block; height: 5px; border-radius: 3px; width: 71%; background: #FFFFFF"></span></span>
+                <span style="width: 32px; text-align: right; font-weight: 600; color: #FFFFFF">71%</span>
+              </div>
+            
+              <div style="display: flex; align-items: center; gap: 8px; font-size: 12px">
+                <span style="width: 56px; font-weight: 500; color: #FFFFFF">Recycle</span>
+                <span style="flex: 1; height: 5px; border-radius: 3px; background: rgba(255,255,255,0.22); display: block; overflow: hidden"><span style="display: block; height: 5px; border-radius: 3px; width: 88%; background: #FFFFFF"></span></span>
+                <span style="width: 32px; text-align: right; font-weight: 600; color: #FFFFFF">88%</span>
+              </div>
+            
+              <div style="display: flex; align-items: center; gap: 8px; font-size: 12px">
+                <span style="width: 56px; font-weight: 500; color: #FFFFFF">FOGO</span>
+                <span style="flex: 1; height: 5px; border-radius: 3px; background: rgba(255,255,255,0.22); display: block; overflow: hidden"><span style="display: block; height: 5px; border-radius: 3px; width: 46%; background: #FFFFFF"></span></span>
+                <span style="width: 32px; text-align: right; font-weight: 600; color: #FFFFFF">46%</span>
+              </div>
+            
+          </div>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 6px; padding: 0 4px">
+          <h3 style="font-size: 18px; color: #1F2326">The evening before</h3>
+          <p style="font-size: 14px; line-height: 1.55; color: #53565A">The whole tile turns ThinkOS green from late afternoon, so it reads from across the room: put these bins out.</p>
+        </div>
+      </div>
+    
+      <div style="display: flex; flex-direction: column; gap: 16px">
+        <div style="background: #FFFFFF; border: 1px solid #DCE5DE; border-radius: 22px; padding: 20px; display: flex; flex-direction: column; gap: 4px; min-height: 230px; box-sizing: border-box">
+          <span style="font-size: 11px; font-weight: 600; letter-spacing: 0.1em; color: #205C40; display: flex; align-items: center; gap: 6px"><span style="width: 6px; height: 6px; border-radius: 50%; background: #43B02A"></span>COLLECTED</span>
+          <span style="font-size: 30px; font-weight: 700; line-height: 1.15; color: #1F2326">Emptied</span>
+          <span style="font-size: 13px; line-height: 1.4; color: #53565A">General + FOGO · bring bins in</span>
+          <div style="display: flex; flex-direction: column; gap: 8px; margin-top: auto; padding-top: 16px">
+            
+              <div style="display: flex; align-items: center; gap: 8px; font-size: 12px">
+                <span style="width: 56px; font-weight: 500; color: #1F2326">General</span>
+                <span style="flex: 1; height: 5px; border-radius: 3px; background: #E6EBE7; display: block; overflow: hidden"><span style="display: block; height: 5px; border-radius: 3px; width: 0%; background: #205C40"></span></span>
+                <span style="width: 32px; text-align: right; font-weight: 600; color: #1F2326">0%</span>
+              </div>
+            
+              <div style="display: flex; align-items: center; gap: 8px; font-size: 12px">
+                <span style="width: 56px; font-weight: 500; color: #8A5300">Recycle</span>
+                <span style="flex: 1; height: 5px; border-radius: 3px; background: #E6EBE7; display: block; overflow: hidden"><span style="display: block; height: 5px; border-radius: 3px; width: 88%; background: #F19E21"></span></span>
+                <span style="width: 32px; text-align: right; font-weight: 600; color: #8A5300">88%</span>
+              </div>
+            
+              <div style="display: flex; align-items: center; gap: 8px; font-size: 12px">
+                <span style="width: 56px; font-weight: 500; color: #1F2326">FOGO</span>
+                <span style="flex: 1; height: 5px; border-radius: 3px; background: #E6EBE7; display: block; overflow: hidden"><span style="display: block; height: 5px; border-radius: 3px; width: 0%; background: #205C40"></span></span>
+                <span style="width: 32px; text-align: right; font-weight: 600; color: #1F2326">0%</span>
+              </div>
+            
+          </div>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 6px; padding: 0 4px">
+          <h3 style="font-size: 18px; color: #1F2326">After the truck</h3>
+          <p style="font-size: 14px; line-height: 1.55; color: #53565A">The lid sensor registers the lift and the level drops to empty. A prompt to bring the bins in.</p>
+        </div>
+      </div>
+    
+      <div style="display: flex; flex-direction: column; gap: 16px">
+        <div style="background: #FCEBD0; border: 1px solid #F3D3A0; border-radius: 22px; padding: 20px; display: flex; flex-direction: column; gap: 4px; min-height: 230px; box-sizing: border-box">
+          <span style="font-size: 11px; font-weight: 600; letter-spacing: 0.1em; color: #8A5300; display: flex; align-items: center; gap: 6px"><span style="width: 6px; height: 6px; border-radius: 50%; background: #F19E21"></span>CHECK BIN</span>
+          <span style="font-size: 30px; font-weight: 700; line-height: 1.15; color: #1F2326">Lid open</span>
+          <span style="font-size: 13px; line-height: 1.4; color: #5C4A2E">FOGO · open since 2:40 pm</span>
+          <div style="display: flex; flex-direction: column; gap: 8px; margin-top: auto; padding-top: 16px">
+            
+              <div style="display: flex; align-items: center; gap: 8px; font-size: 12px">
+                <span style="width: 56px; font-weight: 500; color: #1F2326">General</span>
+                <span style="flex: 1; height: 5px; border-radius: 3px; background: #F3DDB8; display: block; overflow: hidden"><span style="display: block; height: 5px; border-radius: 3px; width: 62%; background: #205C40"></span></span>
+                <span style="width: 32px; text-align: right; font-weight: 600; color: #1F2326">62%</span>
+              </div>
+            
+              <div style="display: flex; align-items: center; gap: 8px; font-size: 12px">
+                <span style="width: 56px; font-weight: 500; color: #8A5300">Recycle</span>
+                <span style="flex: 1; height: 5px; border-radius: 3px; background: #F3DDB8; display: block; overflow: hidden"><span style="display: block; height: 5px; border-radius: 3px; width: 88%; background: #F19E21"></span></span>
+                <span style="width: 32px; text-align: right; font-weight: 600; color: #8A5300">88%</span>
+              </div>
+            
+              <div style="display: flex; align-items: center; gap: 8px; font-size: 12px">
+                <span style="width: 56px; font-weight: 500; color: #1F2326">FOGO</span>
+                <span style="flex: 1; height: 5px; border-radius: 3px; background: #F3DDB8; display: block; overflow: hidden"><span style="display: block; height: 5px; border-radius: 3px; width: 35%; background: #205C40"></span></span>
+                <span style="width: 32px; text-align: right; font-weight: 600; color: #1F2326">35%</span>
+              </div>
+            
+          </div>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 6px; padding: 0 4px">
+          <h3 style="font-size: 18px; color: #1F2326">Needs a look</h3>
+          <p style="font-size: 14px; line-height: 1.55; color: #53565A">Lid left open or bin tipped over. Amber ground with a plain-word label, never colour alone.</p>
+        </div>
+      </div>
+    
+  </div>
+</section>
+
+<section style="background: #F3F8F1; border-top: 1px solid #DCE5DE; border-bottom: 1px solid #DCE5DE">
+  <div style="max-width: 1240px; margin: 0 auto; padding: 96px 32px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+    <div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+      <span style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #205C40">In the kitchen · Wednesday evening</span>
+      <h2 style="font-size: 40px; line-height: 1.12">Read it from across the room<span style="color: #43B02A">.</span> Or just ask<span style="color: #43B02A">.</span></h2>
+      <p style="font-size: 17px; line-height: 1.6; color: #53565A">Asked aloud, the hub answers from the same ThinkOS data as the tile beside it. The widget appears on the hub's faces and Home Screen, and content tied to a person shows once the hub recognises them.</p>
+      <p style="font-size: 13px; line-height: 1.5; color: #6B6E72">Siri answering for another company's app is reported, not yet confirmed on a device.</p>
+    </div>
+    <div style="flex: 1 1 420px; min-width: 0; background: #FFFFFF; border: 1px solid #DCE5DE; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 16px">
+      <div style="align-self: flex-end; background: #205C40; color: #FFFFFF; border-radius: 18px 18px 4px 18px; padding: 12px 18px; font-size: 16px; font-weight: 500">“Is it bin night?”</div>
+      <div style="align-self: flex-start; max-width: 340px; background: #F4F5F4; border: 1px solid #E3E6E3; border-radius: 18px 18px 18px 4px; padding: 16px 18px; display: flex; flex-direction: column; gap: 10px; font-size: 14px">
+        <span style="font-weight: 600">Yes, it's bin night. Here's what goes out:</span>
+        <span style="color: #53565A">Tonight, Wednesday 18 November</span>
+        <span style="display: flex; justify-content: space-between; gap: 12px"><span>General bin</span><span style="font-weight: 600">71% full</span></span>
+        <span style="display: flex; justify-content: space-between; gap: 12px"><span>FOGO bin</span><span style="font-weight: 600">46% full</span></span>
+        <span style="color: #53565A; padding-top: 4px">Not this week</span>
+        <span style="display: flex; justify-content: space-between; gap: 12px"><span>Recycling bin</span><span style="font-weight: 600; color: #8A5300">88% full</span></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="reward" style="max-width: 1240px; margin: 0 auto; padding: 104px 32px 48px; display: flex; flex-direction: column; gap: 40px">
+  <div style="display: flex; flex-direction: column; gap: 14px; max-width: 760px">
+    <span style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #205C40">Reward scheme</span>
+    <h2 style="font-size: 42px; line-height: 1.12; font-weight: 700; color: #53565A">Start with A$100<span style="color: #43B02A">.</span> Keep it by wasting less<span style="color: #43B02A">.</span></h2>
+  </div>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px">
+    <div style="border: 1px solid #DCE5DE; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 10px">
+      <span style="width: 36px; height: 36px; border-radius: 50%; background: #43B02A; color: #1F2326; font-weight: 600; display: flex; align-items: center; justify-content: center; font-size: 15px">1</span>
+      <h3 style="font-size: 21px">A$100 credit</h3>
+      <p style="font-size: 15px; line-height: 1.55; color: #53565A">Each household begins with A$100 towards a local restaurant or cafe voucher, or other council-approved venues.</p>
+    </div>
+    <div style="border: 1px solid #DCE5DE; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 10px">
+      <span style="width: 36px; height: 36px; border-radius: 50%; background: #43B02A; color: #1F2326; font-weight: 600; display: flex; align-items: center; justify-content: center; font-size: 15px">2</span>
+      <h3 style="font-size: 21px">Six months</h3>
+      <p style="font-size: 15px; line-height: 1.55; color: #53565A">The credit is kept according to general waste avoidance and minimisation, read by two Think Lid sensors: the general bin and the FOGO bin.</p>
+    </div>
+    <div style="border: 1px solid #DCE5DE; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 10px">
+      <span style="width: 36px; height: 36px; border-radius: 50%; background: #43B02A; color: #1F2326; font-weight: 600; display: flex; align-items: center; justify-content: center; font-size: 15px">3</span>
+      <h3 style="font-size: 21px">QR code voucher</h3>
+      <p style="font-size: 15px; line-height: 1.55; color: #53565A">After six months, the credit that is kept is redeemed by QR code voucher at the venue.</p>
+    </div>
+  </div>
+</section>
+
+<section style="max-width: 1240px; margin: 0 auto; padding: 48px 32px 104px; display: flex; flex-wrap: wrap; gap: 32px; align-items: stretch">
+  <div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+    <h3 style="font-size: 28px; line-height: 1.2">Two sensors, read together<span style="color: #43B02A">.</span></h3>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px">
+      <div style="background: #F4F5F4; border: 1px solid #E3E6E3; border-radius: 18px; padding: 22px; display: flex; flex-direction: column; gap: 8px">
+        <span style="font-size: 11px; font-weight: 600; letter-spacing: 0.1em; color: #205C40">SENSOR 1 · GENERAL BIN</span>
+        <span style="font-weight: 600; font-size: 16px">Is there less waste?</span>
+        <span style="font-size: 14px; line-height: 1.55; color: #53565A">The Think Lid reads the level at each collection. Lower levels keep the credit.</span>
+      </div>
+      <div style="background: #F4F5F4; border: 1px solid #E3E6E3; border-radius: 18px; padding: 22px; display: flex; flex-direction: column; gap: 8px">
+        <span style="font-size: 11px; font-weight: 600; letter-spacing: 0.1em; color: #205C40">SENSOR 2 · FOGO BIN</span>
+        <span style="font-weight: 600; font-size: 16px">Or has it only moved?</span>
+        <span style="font-size: 14px; line-height: 1.55; color: #53565A">A second Think Lid shows whether FOGO has risen as the general bin has fallen.</span>
+      </div>
+      <div style="background: #EEF7EA; border: 1px solid #BCDDB2; border-radius: 18px; padding: 22px; display: flex; flex-direction: column; gap: 8px">
+        <span style="font-size: 11px; font-weight: 600; letter-spacing: 0.1em; color: #205C40">COMBINED</span>
+        <span style="font-weight: 600; font-size: 16px">One household score</span>
+        <span style="font-size: 14px; line-height: 1.55; color: #53565A">Credit is kept when the general bin goes down and FOGO does not rise to match.</span>
+      </div>
+    </div>
+    <div style="border: 1px solid #DCE5DE; border-radius: 18px; padding: 22px; display: flex; flex-direction: column; gap: 10px">
+      <span style="font-weight: 600; font-size: 15px">Still to settle</span>
+      <ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px; font-size: 14px; line-height: 1.5; color: #53565A">
+        <li>The two-sensor rule: [A$__ off for each collection where the general bin is over __%, or FOGO rises by more than __%]</li>
+        <li>Which venues the council approves, and who funds the A$100</li>
+        <li>Whether the recycling bin needs a third sensor</li>
+        <li>Households that move, opt out or share bins</li>
+      </ul>
+    </div>
+  </div>
+  <div style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+    <div style="background: #FFFFFF; border: 1px solid #DCE5DE; border-radius: 22px; padding: 22px; display: flex; flex-direction: column; gap: 4px">
+      <span style="font-size: 11px; font-weight: 600; letter-spacing: 0.1em; color: #205C40; display: flex; align-items: center; gap: 6px"><span style="width: 6px; height: 6px; border-radius: 50%; background: #43B02A"></span>CREDIT KEPT</span>
+      <span style="font-size: 34px; font-weight: 700; color: #1F2326">A$[__]</span>
+      <span style="font-size: 13px; color: #53565A">of A$100 · [__] weeks to go</span>
+      <div style="display: flex; flex-direction: column; gap: 8px; padding-top: 16px">
+        
+          <div style="display: flex; align-items: center; gap: 8px; font-size: 12px">
+            <span style="width: 56px; font-weight: 500; color: #1F2326">General</span>
+            <span style="flex: 1; height: 5px; border-radius: 3px; background: #E6EBE7; display: block; overflow: hidden"><span style="display: block; height: 5px; border-radius: 3px; width: 62%; background: #205C40"></span></span>
+            <span style="width: 32px; text-align: right; font-weight: 600; color: #1F2326">62%</span>
+          </div>
+        
+          <div style="display: flex; align-items: center; gap: 8px; font-size: 12px">
+            <span style="width: 56px; font-weight: 500; color: #8A5300">Recycle</span>
+            <span style="flex: 1; height: 5px; border-radius: 3px; background: #E6EBE7; display: block; overflow: hidden"><span style="display: block; height: 5px; border-radius: 3px; width: 88%; background: #F19E21"></span></span>
+            <span style="width: 32px; text-align: right; font-weight: 600; color: #8A5300">88%</span>
+          </div>
+        
+          <div style="display: flex; align-items: center; gap: 8px; font-size: 12px">
+            <span style="width: 56px; font-weight: 500; color: #1F2326">FOGO</span>
+            <span style="flex: 1; height: 5px; border-radius: 3px; background: #E6EBE7; display: block; overflow: hidden"><span style="display: block; height: 5px; border-radius: 3px; width: 35%; background: #205C40"></span></span>
+            <span style="width: 32px; text-align: right; font-weight: 600; color: #1F2326">35%</span>
+          </div>
+        
+      </div>
+    </div>
+    <p style="font-size: 14px; line-height: 1.55; color: #53565A">A fifth state for the same widget: how much of the A$100 is still held, beside the bins that decide it.</p>
+  </div>
+</section>
+
+<section style="background: #205C40; color: #FFFFFF">
+  <div style="max-width: 1240px; margin: 0 auto; padding: 96px 32px; display: flex; flex-wrap: wrap; gap: 48px">
+    <div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+      <span style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #BFE3B4">Waste patents</span>
+      <h2 style="font-size: 40px; line-height: 1.12; color: #FFFFFF">14 granted<span style="color: #43B02A">.</span> 12 pending<span style="color: #43B02A">.</span></h2>
+      <p style="font-size: 16px; line-height: 1.6; color: #DCEDDF">Three families: Distributed Monitoring (P3322), Bin Sensor (P3262) and Bin Status (P3818). The in-home widget maps to Bin Status System and Method (P3818, pending): a display in the home, separate from the bin, showing level, lid status and collection pending.</p>
+      <p style="font-size: 13px; line-height: 1.5; color: #BFE3B4">Xorro Pty Ltd. Counts to 15 November 2026. UK validation of the European patent is under way.</p>
+    </div>
+    <div style="flex: 1 1 420px; min-width: 0; border: 1px solid #3D7A5D; border-radius: 20px; padding: 8px 24px; overflow-x: auto">
+      <table style="width: 100%; border-collapse: collapse; font-size: 15px; color: #FFFFFF">
+        <thead>
+          <tr style="color: #BFE3B4; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase">
+            <th style="text-align: left; padding: 14px 0; font-weight: 600">Territory</th>
+            <th style="text-align: right; padding: 14px 0; font-weight: 600">Granted</th>
+            <th style="text-align: right; padding: 14px 0; font-weight: 600">Pending</th>
+          </tr>
+        </thead>
+        <tbody>
+          
+            <tr style="border-top: 1px solid #3D7A5D">
+              <td style="padding: 10px 0">Australia</td>
+              <td style="padding: 10px 0; text-align: right; font-weight: 600">5</td>
+              <td style="padding: 10px 0; text-align: right; color: #DCEDDF">1</td>
+            </tr>
+          
+            <tr style="border-top: 1px solid #3D7A5D">
+              <td style="padding: 10px 0">New Zealand</td>
+              <td style="padding: 10px 0; text-align: right; font-weight: 600">2</td>
+              <td style="padding: 10px 0; text-align: right; color: #DCEDDF">1</td>
+            </tr>
+          
+            <tr style="border-top: 1px solid #3D7A5D">
+              <td style="padding: 10px 0">United States</td>
+              <td style="padding: 10px 0; text-align: right; font-weight: 600">3</td>
+              <td style="padding: 10px 0; text-align: right; color: #DCEDDF">1</td>
+            </tr>
+          
+            <tr style="border-top: 1px solid #3D7A5D">
+              <td style="padding: 10px 0">China</td>
+              <td style="padding: 10px 0; text-align: right; font-weight: 600">1</td>
+              <td style="padding: 10px 0; text-align: right; color: #DCEDDF">2</td>
+            </tr>
+          
+            <tr style="border-top: 1px solid #3D7A5D">
+              <td style="padding: 10px 0">India</td>
+              <td style="padding: 10px 0; text-align: right; font-weight: 600">1</td>
+              <td style="padding: 10px 0; text-align: right; color: #DCEDDF">1</td>
+            </tr>
+          
+            <tr style="border-top: 1px solid #3D7A5D">
+              <td style="padding: 10px 0">Singapore</td>
+              <td style="padding: 10px 0; text-align: right; font-weight: 600">1</td>
+              <td style="padding: 10px 0; text-align: right; color: #DCEDDF">1</td>
+            </tr>
+          
+            <tr style="border-top: 1px solid #3D7A5D">
+              <td style="padding: 10px 0">Europe (unitary)</td>
+              <td style="padding: 10px 0; text-align: right; font-weight: 600">1</td>
+              <td style="padding: 10px 0; text-align: right; color: #DCEDDF">2</td>
+            </tr>
+          
+            <tr style="border-top: 1px solid #3D7A5D">
+              <td style="padding: 10px 0">Canada</td>
+              <td style="padding: 10px 0; text-align: right; font-weight: 600">0</td>
+              <td style="padding: 10px 0; text-align: right; color: #DCEDDF">2</td>
+            </tr>
+          
+            <tr style="border-top: 1px solid #3D7A5D">
+              <td style="padding: 10px 0">Hong Kong</td>
+              <td style="padding: 10px 0; text-align: right; font-weight: 600">0</td>
+              <td style="padding: 10px 0; text-align: right; color: #DCEDDF">1</td>
+            </tr>
+          
+          <tr style="border-top: 1px solid #BFE3B4">
+            <td style="padding: 14px 0; font-weight: 600">Total</td>
+            <td style="padding: 14px 0; text-align: right; font-weight: 700; color: #43B02A">14</td>
+            <td style="padding: 14px 0; text-align: right; font-weight: 600">12</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section style="max-width: 1240px; margin: 0 auto; padding: 72px 32px 24px">
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; font-size: 14px; line-height: 1.55; color: #53565A">
+    <div style="border: 1px solid #DCE5DE; border-radius: 16px; padding: 20px"><span style="display: block; font-weight: 600; color: #1F2326; margin-bottom: 4px">Proposed design</span>November 2026. Every figure on these tiles is sample data.</div>
+    <div style="border: 1px solid #DCE5DE; border-radius: 16px; padding: 20px"><span style="display: block; font-weight: 600; color: #1F2326; margin-bottom: 4px">One iOS widget</span>The hub shows the small widget of an iPhone app, so this is one widget, not a separate hub build.</div>
+    <div style="border: 1px solid #DCE5DE; border-radius: 16px; padding: 20px"><span style="display: block; font-weight: 600; color: #1F2326; margin-bottom: 4px">Illustrative layout</span>Not Apple's interface.</div>
+  </div>
+</section>
+
+<section id="talk" style="max-width: 1240px; margin: 0 auto; padding: 48px 32px 96px">
+  <div style="background: #F3F8F1; border: 1px solid #DCE5DE; border-radius: 28px; padding: 60px 48px; display: flex; flex-wrap: wrap; gap: 28px; align-items: center; justify-content: space-between">
+    <div style="flex: 999 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+      <h2 style="font-size: 42px; line-height: 1.1; font-weight: 700; color: #53565A">Bring ThinkOS home<span style="color: #43B02A">.</span></h2>
+      <p style="font-size: 17px; line-height: 1.5; color: #53565A">[CONTACT NAME, ROLE] · [EMAIL] · [PHONE]</p>
+    </div>
+    <a href="mailto:[EMAIL]" style="background: #205C40; color: #FFFFFF; text-decoration: none; padding: 16px 28px; border-radius: 999px; font-weight: 600">Book a conversation</a>
+  </div>
+</section>
+
+<footer style="border-top: 1px solid #DCE5DE">
+  <div style="max-width: 1240px; margin: 0 auto; padding: 28px 32px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; align-items: center; font-size: 13px; color: #53565A">
+    <img src="assets/matter-logo.png" alt="Matter" style="height: 22px; width: auto; display: block">
+    <span>HomeView and Siri are trademarks of Apple Inc. Not affiliated with or endorsed by Apple.</span>
+    <span>© 2026 Matter</span>
+  </div>
+</footer>
+
+</div>
+</body>
+</html>
