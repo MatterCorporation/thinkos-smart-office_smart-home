@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smart office — AIRS automated invoice reconciliation</title>
+<link rel="icon" href="assets/matter-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:#205C40}a:hover{color:#163F2C}
+h1,h2,h3{font-family:Poppins,sans-serif;margin:0;letter-spacing:-0.01em;font-weight:600;color:#205C40}
+p{margin:0}
+</style>
+
+<style>html{scroll-behavior:smooth}img{max-width:100%}</style>
+</head>
+<body>
+<div style="font-family: Poppins, sans-serif; color: #1F2326; background: #FFFFFF; min-height: 100vh">
+
+<header style="max-width: 1240px; margin: 0 auto; padding: 22px 32px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
+  <a href="index.html" style="display: flex; align-items: center; gap: 12px; text-decoration: none">
+    <img src="assets/matter-logo.png" alt="Matter — home" style="height: 34px; width: auto; display: block">
+    <span style="font-size: 13px; color: #53565A; border: 1px solid #C9D6CC; border-radius: 999px; padding: 4px 10px">ThinkOS</span>
+  </a>
+  <nav style="display: flex; flex-wrap: wrap; gap: 26px; align-items: center; font-size: 15px">
+    <a href="index.html" style="color: #53565A; text-decoration: none">Overview</a>
+    <a href="smart-home.html" style="color: #53565A; text-decoration: none">Smart home</a>
+    <a href="smart-office.html" style="color: #205C40; text-decoration: none; font-weight: 600">Smart office</a>
+    <a href="#talk" style="border: 1px solid #53565A; color: #1F2326; text-decoration: none; padding: 10px 18px; border-radius: 999px; font-weight: 500">Get in touch</a>
+  </nav>
+</header>
+
+<div style="padding: 0 16px">
+<section style="background: #205C40; color: #FFFFFF; border-radius: 28px; max-width: 1376px; margin: 0 auto; box-sizing: border-box">
+  <div style="max-width: 1240px; margin: 0 auto; padding: 80px 32px 88px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+    <div style="flex: 999 1 500px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+      <span style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #BFE3B4">ThinkOS Office · AIRS</span>
+      <h1 style="font-size: clamp(42px, 5.4vw, 72px); line-height: 1.05; font-weight: 700; color: #FFFFFF">Only pay for the bins that were full<span style="color: #43B02A">.</span></h1>
+      <p style="font-size: 19px; line-height: 1.6; color: #DCEDDF; max-width: 560px">AIRS, the Automated Invoice Reconciliation System, checks every waste contractor invoice against ThinkLid sensor data and flags the charges that don't add up.</p>
+      <div style="display: flex; flex-wrap: wrap; gap: 12px">
+        <a href="#how" style="background: #FFFFFF; color: #205C40; text-decoration: none; padding: 15px 24px; border-radius: 999px; font-weight: 600">How AIRS works</a>
+        <a href="#rules" style="border: 1px solid #FFFFFF; color: #FFFFFF; text-decoration: none; padding: 14px 24px; border-radius: 999px; font-weight: 500">The rules</a>
+      </div>
+    </div>
+    <div style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+      <div style="background: #FFFFFF; color: #1F2326; border-radius: 22px; padding: 24px; box-shadow: 0 30px 60px rgba(0,0,0,0.25); display: flex; flex-direction: column; gap: 16px">
+        <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px">
+          <div style="display: flex; flex-direction: column; gap: 2px">
+            <span style="font-size: 12px; color: #6B6E72">Invoice [#] · November</span>
+            <span style="font-size: 18px; font-weight: 600">Reconciliation</span>
+          </div>
+          <img src="assets/matter-logo.png" alt="" aria-hidden="true" style="height: 20px; width: auto; display: block">
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px">
+          <div style="background: #F4F5F4; border: 1px solid #E3E6E3; border-radius: 14px; padding: 12px; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 11px; color: #6B6E72">Matched</span><span style="font-size: 20px; font-weight: 700; color: #205C40">3 of 5</span></div>
+          <div style="background: #FCEBD0; border: 1px solid #F3D3A0; border-radius: 14px; padding: 12px; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 11px; color: #5C4A2E">Disputed</span><span style="font-size: 20px; font-weight: 700; color: #8A5300">A$42.00</span></div>
+          <div style="background: #F4F5F4; border: 1px solid #E3E6E3; border-radius: 14px; padding: 12px; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 11px; color: #6B6E72">Missing data</span><span style="font-size: 20px; font-weight: 700; color: #1F2326">1</span></div>
+        </div>
+        <div style="display: flex; flex-direction: column">
+          
+            <div style="display: flex; align-items: center; gap: 12px; padding: 11px 0; border-top: 1px solid #ECEEEC; font-size: 13px">
+              <div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 1px">
+                <span style="font-weight: 600">L2 · General</span>
+                <span style="font-size: 11px; color: #6B6E72">Mon 9 Nov · fill before service 92%</span>
+              </div>
+              <span style="font-weight: 600; width: 64px; text-align: right">A$48.00</span>
+              <span style="width: 108px; text-align: center; font-size: 11px; font-weight: 600; padding: 5px 0; border-radius: 999px; background: #EEF7EA; color: #205C40; border: 1px solid #BCDDB2">Matched</span>
+            </div>
+          
+            <div style="display: flex; align-items: center; gap: 12px; padding: 11px 0; border-top: 1px solid #ECEEEC; font-size: 13px">
+              <div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 1px">
+                <span style="font-weight: 600">L2 · Recycling</span>
+                <span style="font-size: 11px; color: #6B6E72">Mon 9 Nov · fill before service 34%</span>
+              </div>
+              <span style="font-weight: 600; width: 64px; text-align: right">A$42.00</span>
+              <span style="width: 108px; text-align: center; font-size: 11px; font-weight: 600; padding: 5px 0; border-radius: 999px; background: #FCEBD0; color: #8A5300; border: 1px solid #F3D3A0">Questionable</span>
+            </div>
+          
+            <div style="display: flex; align-items: center; gap: 12px; padding: 11px 0; border-top: 1px solid #ECEEEC; font-size: 13px">
+              <div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 1px">
+                <span style="font-weight: 600">L3 · FOGO</span>
+                <span style="font-size: 11px; color: #6B6E72">Tue 10 Nov · fill before service 85%</span>
+              </div>
+              <span style="font-weight: 600; width: 64px; text-align: right">A$45.00</span>
+              <span style="width: 108px; text-align: center; font-size: 11px; font-weight: 600; padding: 5px 0; border-radius: 999px; background: #EEF7EA; color: #205C40; border: 1px solid #BCDDB2">Matched</span>
+            </div>
+          
+            <div style="display: flex; align-items: center; gap: 12px; padding: 11px 0; border-top: 1px solid #ECEEEC; font-size: 13px">
+              <div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 1px">
+                <span style="font-weight: 600">B1 · Cardboard</span>
+                <span style="font-size: 11px; color: #6B6E72">Wed 11 Nov · fill before service 74%</span>
+              </div>
+              <span style="font-weight: 600; width: 64px; text-align: right">A$52.00</span>
+              <span style="width: 108px; text-align: center; font-size: 11px; font-weight: 600; padding: 5px 0; border-radius: 999px; background: #EEF7EA; color: #205C40; border: 1px solid #BCDDB2">Matched</span>
+            </div>
+          
+            <div style="display: flex; align-items: center; gap: 12px; padding: 11px 0; border-top: 1px solid #ECEEEC; font-size: 13px">
+              <div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 1px">
+                <span style="font-weight: 600">L4 · General</span>
+                <span style="font-size: 11px; color: #6B6E72">Wed 11 Nov · fill before service no sensor</span>
+              </div>
+              <span style="font-weight: 600; width: 64px; text-align: right">A$48.00</span>
+              <span style="width: 108px; text-align: center; font-size: 11px; font-weight: 600; padding: 5px 0; border-radius: 999px; background: #F4F5F4; color: #53565A; border: 1px solid #E3E6E3">Missing data</span>
+            </div>
+          
+        </div>
+      </div>
+      <span style="font-size: 12px; color: #BFE3B4; text-align: center">Illustrative · sample data</span>
+    </div>
+  </div>
+</section>
+</div>
+
+<section style="max-width: 1240px; margin: 0 auto; padding: 104px 32px 40px; display: flex; flex-direction: column; gap: 14px; align-items: center; text-align: center">
+  <h2 style="font-size: clamp(34px, 4.2vw, 52px); line-height: 1.1; font-weight: 700; color: #53565A">Was that collection needed<span style="color: #43B02A">?</span></h2>
+  <p style="font-size: 18px; line-height: 1.6; color: #53565A; max-width: 700px">Waste contractors bill per lift. ThinkLid already knows how full each container was before the truck arrived, so ThinkOS can check every line of the invoice automatically.</p>
+</section>
+
+<section id="how" style="max-width: 1240px; margin: 0 auto; padding: 32px 32px 104px; display: flex; flex-direction: column; gap: 36px">
+  <span style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #205C40">How AIRS works</span>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px">
+    <div style="border: 1px solid #DCE5DE; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 10px">
+      <span style="width: 36px; height: 36px; border-radius: 50%; background: #43B02A; color: #1F2326; font-weight: 600; display: flex; align-items: center; justify-content: center; font-size: 15px">1</span>
+      <h3 style="font-size: 21px">Bring the data together</h3>
+      <p style="font-size: 15px; line-height: 1.55; color: #53565A">Waste level data from ThinkLid sensors and the contractor's invoice data are loaded side by side.</p>
+    </div>
+    <div style="border: 1px solid #DCE5DE; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 10px">
+      <span style="width: 36px; height: 36px; border-radius: 50%; background: #43B02A; color: #1F2326; font-weight: 600; display: flex; align-items: center; justify-content: center; font-size: 15px">2</span>
+      <h3 style="font-size: 21px">Check every charge</h3>
+      <p style="font-size: 15px; line-height: 1.55; color: #53565A">Each collection is validated against how full the container was in the 24 hours before service.</p>
+    </div>
+    <div style="border: 1px solid #DCE5DE; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 10px">
+      <span style="width: 36px; height: 36px; border-radius: 50%; background: #43B02A; color: #1F2326; font-weight: 600; display: flex; align-items: center; justify-content: center; font-size: 15px">3</span>
+      <h3 style="font-size: 21px">Flag what doesn't add up</h3>
+      <p style="font-size: 15px; line-height: 1.55; color: #53565A">Questionable charges, where a container wasn't full enough to justify collection, are flagged with a confidence score.</p>
+    </div>
+    <div style="border: 1px solid #DCE5DE; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 10px">
+      <span style="width: 36px; height: 36px; border-radius: 50%; background: #43B02A; color: #1F2326; font-weight: 600; display: flex; align-items: center; justify-content: center; font-size: 15px">4</span>
+      <h3 style="font-size: 21px">Report to accounts</h3>
+      <p style="font-size: 15px; line-height: 1.55; color: #53565A">Summary statistics, discrepancy details and missing data, exported as CSV or JSON for accounting review.</p>
+    </div>
+  </div>
+</section>
+
+<section id="rules" style="background: #F3F8F1; border-top: 1px solid #DCE5DE; border-bottom: 1px solid #DCE5DE">
+  <div style="max-width: 1240px; margin: 0 auto; padding: 96px 32px; display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-start">
+    <div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+      <span style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #205C40">Reconciliation rules</span>
+      <h2 style="font-size: 40px; line-height: 1.12">Simple rules<span style="color: #43B02A">.</span> Set by you<span style="color: #43B02A">.</span></h2>
+      <p style="font-size: 17px; line-height: 1.6; color: #53565A">Defaults work out of the box, and every threshold can be configured for different waste container types.</p>
+    </div>
+    <div style="flex: 999 1 560px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px">
+      <div style="background: #FFFFFF; border: 1px solid #DCE5DE; border-radius: 20px; padding: 26px; display: flex; flex-direction: column; gap: 6px">
+        <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; color: #205C40">COLLECTION THRESHOLD</span>
+        <span style="font-size: 40px; font-weight: 700; color: #1F2326; line-height: 1.1">80%</span>
+        <span style="font-size: 14px; line-height: 1.5; color: #53565A">Default fill level that makes a collection legitimate.</span>
+      </div>
+      <div style="background: #FFFFFF; border: 1px solid #DCE5DE; border-radius: 20px; padding: 26px; display: flex; flex-direction: column; gap: 6px">
+        <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; color: #205C40">TOLERANCE</span>
+        <span style="font-size: 40px; font-weight: 700; color: #1F2326; line-height: 1.1">±10%</span>
+        <span style="font-size: 14px; line-height: 1.5; color: #53565A">Acceptable variance before a charge is questioned.</span>
+      </div>
+      <div style="background: #FFFFFF; border: 1px solid #DCE5DE; border-radius: 20px; padding: 26px; display: flex; flex-direction: column; gap: 6px">
+        <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; color: #205C40">TIME WINDOW</span>
+        <span style="font-size: 40px; font-weight: 700; color: #1F2326; line-height: 1.1">24 h</span>
+        <span style="font-size: 14px; line-height: 1.5; color: #53565A">Waste levels analysed in the 24 hours before service.</span>
+      </div>
+      <div style="background: #FFFFFF; border: 1px solid #DCE5DE; border-radius: 20px; padding: 26px; display: flex; flex-direction: column; gap: 6px">
+        <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; color: #205C40">SERVICE TYPE</span>
+        <span style="font-size: 24px; font-weight: 700; color: #1F2326; line-height: 1.25">Collection vs maintenance</span>
+        <span style="font-size: 14px; line-height: 1.5; color: #53565A">Each is validated differently, so repairs aren't flagged as empty lifts.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="max-width: 1240px; margin: 0 auto; padding: 104px 32px; display: flex; flex-wrap: wrap; gap: 32px; align-items: stretch">
+  <div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+    <div style="display: flex; flex-direction: column; gap: 14px">
+      <span style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #205C40">What you get</span>
+      <h2 style="font-size: 40px; line-height: 1.12; font-weight: 700; color: #53565A">Billing accuracy<span style="color: #43B02A">,</span> checked automatically<span style="color: #43B02A">.</span></h2>
+    </div>
+    <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px">
+      <div style="background: #F4F5F4; border: 1px solid #E3E6E3; border-radius: 18px; padding: 22px; display: flex; flex-direction: column; gap: 6px">
+        <span style="font-weight: 600; font-size: 16px">Match rates and confidence scores</span>
+        <span style="font-size: 14px; line-height: 1.5; color: #53565A">For every reconciliation result.</span>
+      </div>
+      <div style="background: #F4F5F4; border: 1px solid #E3E6E3; border-radius: 18px; padding: 22px; display: flex; flex-direction: column; gap: 6px">
+        <span style="font-weight: 600; font-size: 16px">Disputed amounts</span>
+        <span style="font-size: 14px; line-height: 1.5; color: #53565A">The charges that need investigating, totalled.</span>
+      </div>
+      <div style="background: #F4F5F4; border: 1px solid #E3E6E3; border-radius: 18px; padding: 22px; display: flex; flex-direction: column; gap: 6px">
+        <span style="font-weight: 600; font-size: 16px">Missing data alerts</span>
+        <span style="font-size: 14px; line-height: 1.5; color: #53565A">Containers billed without sensor coverage.</span>
+      </div>
+      <div style="background: #F4F5F4; border: 1px solid #E3E6E3; border-radius: 18px; padding: 22px; display: flex; flex-direction: column; gap: 6px">
+        <span style="font-weight: 600; font-size: 16px">Exportable results</span>
+        <span style="font-size: 14px; line-height: 1.5; color: #53565A">CSV and JSON, ready for your accounting system.</span>
+      </div>
+    </div>
+  </div>
+  <div style="flex: 1 1 320px; min-width: 0; background: #205C40; color: #FFFFFF; border-radius: 24px; padding: 32px; display: flex; flex-direction: column; gap: 16px">
+    <h3 style="font-size: 24px; color: #FFFFFF">Runs on its own</h3>
+    <p style="font-size: 15px; line-height: 1.6; color: #DCEDDF">AIRS integrates with existing ThinkOS infrastructure and accounting systems, and can be scheduled to run automatically on every new invoice.</p>
+    <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; color: #BFE3B4; padding-top: 8px">COMING NEXT</span>
+    <ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #FFFFFF">
+      <li>Email alerts</li>
+      <li>Dashboard integration</li>
+      <li>Contractor performance tracking</li>
+    </ul>
+  </div>
+</section>
+
+<section style="max-width: 1240px; margin: 0 auto; padding: 0 32px 104px; display: flex; flex-direction: column; gap: 36px">
+  <div style="display: flex; flex-direction: column; gap: 14px; max-width: 760px">
+    <span style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #205C40">ThinkLid in the office</span>
+    <h2 style="font-size: 40px; line-height: 1.12; font-weight: 700; color: #53565A">The data AIRS checks against<span style="color: #43B02A">.</span></h2>
+  </div>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px">
+    <div style="background: #F4F5F4; border: 1px solid #E3E6E3; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column">
+      <div style="height: 220px; box-sizing: border-box; padding: 18px; display: flex; align-items: center; justify-content: center; background: #EEF2EF"><img src="assets/thinklid-sense.png" alt="ThinkLid-Sense level sensing lid" style="max-width: 100%; max-height: 100%; height: auto; display: block"></div>
+      <div style="padding: 22px 24px 26px; display: flex; flex-direction: column; gap: 6px">
+        <span style="font-size: 11px; font-weight: 600; letter-spacing: 0.1em; color: #205C40">LEVEL SENSING</span>
+        <span style="font-size: 20px; font-weight: 700">ThinkLid-Sense<span style="color: #43B02A">.</span></span>
+        <span style="font-size: 15px; line-height: 1.5; color: #53565A">Knows when it's full. Reports fill, lifts and overflow, the evidence behind every AIRS check.</span>
+      </div>
+    </div>
+    <div style="background: #F4F5F4; border: 1px solid #E3E6E3; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column">
+      <div style="height: 220px; box-sizing: border-box; padding: 18px; display: flex; align-items: center; justify-content: center; background: #EEF2EF"><img src="assets/thinklid-shred.png" alt="ThinkLid-Shred secure documents lid" style="max-width: 100%; max-height: 100%; height: auto; display: block"></div>
+      <div style="padding: 22px 24px 26px; display: flex; flex-direction: column; gap: 6px">
+        <span style="font-size: 11px; font-weight: 600; letter-spacing: 0.1em; color: #205C40">SECURE DOCUMENTS</span>
+        <span style="font-size: 20px; font-weight: 700">ThinkLid-Shred<span style="color: #43B02A">.</span></span>
+        <span style="font-size: 15px; line-height: 1.5; color: #53565A">Paper in. Nothing out. Shred run on demand, with fill, custody and lid opening reported.</span>
+      </div>
+    </div>
+    <div style="background: #205C40; border-radius: 22px; padding: 30px; display: flex; flex-direction: column; gap: 10px; color: #FFFFFF">
+      <span style="font-size: 11px; font-weight: 600; letter-spacing: 0.1em; color: #BFE3B4">EXAMPLE · SECURE OFFICE</span>
+      <span style="font-size: 26px; font-weight: 700; line-height: 1.2">Shred + electronic lock<span style="color: #43B02A">.</span></span>
+      <span style="font-size: 15px; line-height: 1.55; color: #DCEDDF">Paper in, custody logged. The electronic lock by Franzen opens for authorised users only, for secure and shared sites.</span>
+      <span style="font-size: 13px; color: #BFE3B4; margin-top: auto; padding-top: 12px">All modules fit the ThinkLid 240L lid.</span>
+    </div>
+  </div>
+</section>
+
+<section id="talk" style="max-width: 1240px; margin: 0 auto; padding: 0 32px 96px">
+  <div style="background: #F3F8F1; border: 1px solid #DCE5DE; border-radius: 28px; padding: 60px 48px; display: flex; flex-wrap: wrap; gap: 28px; align-items: center; justify-content: space-between">
+    <div style="flex: 999 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+      <h2 style="font-size: 42px; line-height: 1.1; font-weight: 700; color: #53565A">Check your next waste invoice<span style="color: #43B02A">.</span></h2>
+      <p style="font-size: 17px; line-height: 1.5; color: #53565A">[CONTACT NAME, ROLE] · [EMAIL] · [PHONE]</p>
+    </div>
+    <a href="mailto:[EMAIL]" style="background: #205C40; color: #FFFFFF; text-decoration: none; padding: 16px 28px; border-radius: 999px; font-weight: 600">Book a conversation</a>
+  </div>
+</section>
+
+<footer style="border-top: 1px solid #DCE5DE">
+  <div style="max-width: 1240px; margin: 0 auto; padding: 28px 32px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; align-items: center; font-size: 13px; color: #53565A">
+    <img src="assets/matter-logo.png" alt="Matter" style="height: 22px; width: auto; display: block">
+    <span>ThinkOS · AIRS Automated Invoice Reconciliation System</span>
+    <span>© 2026 Matter</span>
+  </div>
+</footer>
+
+</div>
+</body>
+</html>

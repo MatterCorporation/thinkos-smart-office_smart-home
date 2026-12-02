@@ -27,7 +27,7 @@ p{margin:0}
   <nav style="display: flex; flex-wrap: wrap; gap: 26px; align-items: center; font-size: 15px">
     <a href="#proven" style="color: #53565A; text-decoration: none">ThinkOS</a>
     <a href="smart-home.html" style="color: #53565A; text-decoration: none">Smart home</a>
-    <span style="color: #8A8D90">Smart office · soon</span>
+    <a href="smart-office.html" style="color: #53565A; text-decoration: none">Smart office</a>
     <a href="#fit" style="color: #53565A; text-decoration: none">The fit</a>
     <a href="#talk" style="border: 1px solid #53565A; color: #1F2326; text-decoration: none; padding: 10px 18px; border-radius: 999px; font-weight: 500">Get in touch</a>
   </nav>
@@ -46,7 +46,11 @@ p{margin:0}
       </div>
     </div>
     <div style="flex: 1 1 420px; min-width: 0; display: flex; justify-content: center">
-      <img src="assets/thinkos-dashboard.png" alt="ThinkOS dashboard on a desktop screen" style="width: 100%; max-width: 560px; height: auto; display: block">
+      <div style="position: relative; width: 100%; max-width: 560px; aspect-ratio: 1 / 0.86">
+        <img src="assets/thinklid-stream-fogo.png" alt="ThinkLid with FOGO stream decal" style="position: absolute; left: 0; top: 0; width: 58%; height: auto; display: block">
+        <img src="assets/thinklid-stream-glass.png" alt="ThinkLid with glass-only stream decal" style="position: absolute; right: 0; top: 16%; width: 58%; height: auto; display: block">
+        <img src="assets/thinklid-stream-general.png" alt="ThinkLid with general waste stream decal" style="position: absolute; left: 16%; bottom: 0; width: 66%; height: auto; display: block; z-index: 1">
+      </div>
     </div>
   </div>
 </section>
@@ -56,24 +60,96 @@ p{margin:0}
   <div style="display: flex; flex-direction: column; gap: 14px; max-width: 760px">
     <span style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #205C40">ThinkOS today</span>
     <h2 style="font-size: 42px; line-height: 1.12; font-weight: 700; color: #53565A">Proven on the street<span style="color: #43B02A">.</span> Ready for the building<span style="color: #43B02A">.</span></h2>
-    <p style="font-size: 18px; line-height: 1.6; color: #53565A">ThinkOS turns sensor data into automated workflows: it watches, alerts, routes and reports. The same engine that knows when a bin is full can know when a room is empty.</p>
+    <p style="font-size: 18px; line-height: 1.6; color: #53565A">ThinkOS turns sensor data into automated workflows: it watches, alerts and reports. The same data that tells a household it is bin night can check a building's waste invoice.</p>
   </div>
   <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px">
     <div style="background: #F4F5F4; border: 1px solid #E3E6E3; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column">
-      <img src="assets/bin-sensor.jpg" alt="Smart bin with Think Lid sensor detecting fill level" style="width: 100%; height: 280px; object-fit: cover; display: block">
+      <div style="height: 280px; background: #EEF2EF; display: flex; align-items: center; justify-content: center; padding: 20px; box-sizing: border-box"><img src="assets/thinklid-sense.png" alt="ThinkLid-Sense level sensing lid" style="max-width: 90%; max-height: 100%; height: auto; display: block"></div>
       <div style="padding: 26px 28px 30px; display: flex; flex-direction: column; gap: 8px">
         <h3 style="font-size: 20px; color: #1F2326">Sensing</h3>
-        <p style="font-size: 15px; line-height: 1.55; color: #53565A">Think Lid sensors report fill level, emptying events and activity in real time.</p>
+        <p style="font-size: 15px; line-height: 1.55; color: #53565A">ThinkLid sensors report fill level, emptying events and activity in real time.</p>
       </div>
     </div>
     <div style="background: #F4F5F4; border: 1px solid #E3E6E3; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column">
-      <img src="assets/thinkos-map.jpg" alt="ThinkOS routing map with inspection routes" style="width: 100%; height: 280px; object-fit: cover; object-position: left top; display: block">
+      <div style="height: 280px; box-sizing: border-box; padding: 28px; display: flex; align-items: center; justify-content: center; background: #EEF2EF">
+        <div style="width: 100%; max-width: 380px; background: #FFFFFF; border: 1px solid #DCE5DE; border-radius: 16px; padding: 16px 18px; display: flex; flex-direction: column; font-size: 13px">
+          <span style="font-size: 12px; color: #6B6E72; padding-bottom: 8px">Invoice check · sample</span>
+          <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 9px 0; border-top: 1px solid #ECEEEC"><span>L2 · General · 92% full</span><span style="font-size: 11px; font-weight: 600; color: #205C40; background: #EEF7EA; border: 1px solid #BCDDB2; border-radius: 999px; padding: 3px 10px">Matched</span></div>
+          <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 9px 0; border-top: 1px solid #ECEEEC"><span>L2 · Recycling · 34% full</span><span style="font-size: 11px; font-weight: 600; color: #8A5300; background: #FCEBD0; border: 1px solid #F3D3A0; border-radius: 999px; padding: 3px 10px">Questionable</span></div>
+          <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 9px 0; border-top: 1px solid #ECEEEC"><span>L3 · FOGO · 85% full</span><span style="font-size: 11px; font-weight: 600; color: #205C40; background: #EEF7EA; border: 1px solid #BCDDB2; border-radius: 999px; padding: 3px 10px">Matched</span></div>
+        </div>
+      </div>
       <div style="padding: 26px 28px 30px; display: flex; flex-direction: column; gap: 8px">
-        <h3 style="font-size: 20px; color: #1F2326">Automated workflows</h3>
-        <p style="font-size: 15px; line-height: 1.55; color: #53565A">Routes, schedules and jobs are created from the data, with cost and emissions reported for each.</p>
+        <h3 style="font-size: 20px; color: #1F2326">Automated invoice checks</h3>
+        <p style="font-size: 15px; line-height: 1.55; color: #53565A">Contractor invoices are matched against sensor data, so you only pay for collections that were needed.</p>
       </div>
     </div>
   </div>
+</section>
+
+<section id="thinklid" style="max-width: 1240px; margin: 0 auto; padding: 24px 32px 104px; display: flex; flex-direction: column; gap: 40px">
+  <div style="display: flex; flex-direction: column; gap: 14px; max-width: 760px">
+    <span style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #205C40">ThinkLid module series · 240L lid</span>
+    <h2 style="font-size: 42px; line-height: 1.12; font-weight: 700; color: #53565A">One lid<span style="color: #43B02A">.</span> Six modules<span style="color: #43B02A">.</span></h2>
+    <p style="font-size: 18px; line-height: 1.6; color: #53565A">Swap-in modules for the ThinkLid 240L lid: vision, sensing, odour, sorting and security. Straight to ThinkOS.</p>
+  </div>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px">
+      <div style="background: #F4F5F4; border: 1px solid #E3E6E3; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column">
+        <div style="height: 210px; box-sizing: border-box; padding: 18px; display: flex; align-items: center; justify-content: center; background: #EEF2EF"><img src="assets/thinklid-eye.png" alt="ThinkLid-Eye module" style="max-width: 100%; max-height: 100%; height: auto; display: block"></div>
+        <div style="padding: 22px 24px 26px; display: flex; flex-direction: column; gap: 6px">
+          <span style="font-size: 11px; font-weight: 600; letter-spacing: 0.1em; color: #205C40">CAMERA MODULE</span>
+          <span style="font-size: 20px; font-weight: 700; color: #1F2326">ThinkLid-Eye<span style="color: #43B02A">.</span></span>
+          <span style="font-size: 15px; line-height: 1.5; color: #53565A">AI spots contamination in every deposit.</span>
+          <span style="font-size: 13px; color: #6B6E72; padding-top: 4px">ThinkOS: Reports contamination, fill and hazards.</span>
+        </div>
+      </div>
+      <div style="background: #F4F5F4; border: 1px solid #E3E6E3; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column">
+        <div style="height: 210px; box-sizing: border-box; padding: 18px; display: flex; align-items: center; justify-content: center; background: #EEF2EF"><img src="assets/thinklid-sense.png" alt="ThinkLid-Sense module" style="max-width: 100%; max-height: 100%; height: auto; display: block"></div>
+        <div style="padding: 22px 24px 26px; display: flex; flex-direction: column; gap: 6px">
+          <span style="font-size: 11px; font-weight: 600; letter-spacing: 0.1em; color: #205C40">LEVEL SENSING</span>
+          <span style="font-size: 20px; font-weight: 700; color: #1F2326">ThinkLid-Sense<span style="color: #43B02A">.</span></span>
+          <span style="font-size: 15px; line-height: 1.5; color: #53565A">Knows when it's full. Lift only what needs it.</span>
+          <span style="font-size: 13px; color: #6B6E72; padding-top: 4px">ThinkOS: Reports fill, lifts, overflow and heat.</span>
+        </div>
+      </div>
+      <div style="background: #F4F5F4; border: 1px solid #E3E6E3; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column">
+        <div style="height: 210px; box-sizing: border-box; padding: 18px; display: flex; align-items: center; justify-content: center; background: #EEF2EF"><img src="assets/thinklid-carbon.png" alt="ThinkLid-Carbon module" style="max-width: 100%; max-height: 100%; height: auto; display: block"></div>
+        <div style="padding: 22px 24px 26px; display: flex; flex-direction: column; gap: 6px">
+          <span style="font-size: 11px; font-weight: 600; letter-spacing: 0.1em; color: #205C40">ODOUR MANAGEMENT</span>
+          <span style="font-size: 20px; font-weight: 700; color: #1F2326">ThinkLid-Carbon<span style="color: #43B02A">.</span></span>
+          <span style="font-size: 15px; line-height: 1.5; color: #53565A">Carbon filter takes the smell out. Made for FOGO.</span>
+          <span style="font-size: 13px; color: #6B6E72; padding-top: 4px">ThinkOS: Pad changes logged.</span>
+        </div>
+      </div>
+      <div style="background: #F4F5F4; border: 1px solid #E3E6E3; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column">
+        <div style="height: 210px; box-sizing: border-box; padding: 18px; display: flex; align-items: center; justify-content: center; background: #EEF2EF"><img src="assets/thinklid-bottle.png" alt="ThinkLid-Bottle module" style="max-width: 100%; max-height: 100%; height: auto; display: block"></div>
+        <div style="padding: 22px 24px 26px; display: flex; flex-direction: column; gap: 6px">
+          <span style="font-size: 11px; font-weight: 600; letter-spacing: 0.1em; color: #205C40">CONTAINER RECYCLING</span>
+          <span style="font-size: 20px; font-weight: 700; color: #1F2326">ThinkLid-Bottle<span style="color: #43B02A">.</span></span>
+          <span style="font-size: 15px; line-height: 1.5; color: #53565A">Star-seal opening. Only containers get in.</span>
+          <span style="font-size: 13px; color: #6B6E72; padding-top: 4px">ThinkOS: Deposits counted, fill.</span>
+        </div>
+      </div>
+      <div style="background: #F4F5F4; border: 1px solid #E3E6E3; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column">
+        <div style="height: 210px; box-sizing: border-box; padding: 18px; display: flex; align-items: center; justify-content: center; background: #EEF2EF"><img src="assets/thinklid-shred.png" alt="ThinkLid-Shred module" style="max-width: 100%; max-height: 100%; height: auto; display: block"></div>
+        <div style="padding: 22px 24px 26px; display: flex; flex-direction: column; gap: 6px">
+          <span style="font-size: 11px; font-weight: 600; letter-spacing: 0.1em; color: #205C40">SECURE DOCUMENTS</span>
+          <span style="font-size: 20px; font-weight: 700; color: #1F2326">ThinkLid-Shred<span style="color: #43B02A">.</span></span>
+          <span style="font-size: 15px; line-height: 1.5; color: #53565A">Paper in. Nothing out. Shred run on demand.</span>
+          <span style="font-size: 13px; color: #6B6E72; padding-top: 4px">ThinkOS: Fill, custody, lid opened.</span>
+        </div>
+      </div>
+      <div style="background: #F4F5F4; border: 1px solid #E3E6E3; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column">
+        <div style="height: 210px; box-sizing: border-box; padding: 18px; display: flex; align-items: center; justify-content: center; background: #EEF2EF"><img src="assets/thinklid-stream-general.png" alt="ThinkLid-Stream module" style="max-width: 100%; max-height: 100%; height: auto; display: block"></div>
+        <div style="padding: 22px 24px 26px; display: flex; flex-direction: column; gap: 6px">
+          <span style="font-size: 11px; font-weight: 600; letter-spacing: 0.1em; color: #205C40">STREAM DECALS</span>
+          <span style="font-size: 20px; font-weight: 700; color: #1F2326">ThinkLid-Stream<span style="color: #43B02A">.</span></span>
+          <span style="font-size: 15px; line-height: 1.5; color: #53565A">Right bin, first time. General waste, FOGO, glass.</span>
+          <span style="font-size: 13px; color: #6B6E72; padding-top: 4px">ThinkOS: Measure sorting with Eye.</span>
+        </div>
+      </div>
+  </div>
+  <p style="font-size: 13px; color: #6B6E72">All modules fit the ThinkLid 240L lid. Lock options by Franzen: gravity lock or electronic lock. Specifications are design targets and may change.</p>
 </section>
 
 <section id="why" style="background: #F3F8F1; border-top: 1px solid #DCE5DE; border-bottom: 1px solid #DCE5DE">
@@ -100,7 +176,7 @@ p{margin:0}
     <div style="display: flex; flex-direction: column; gap: 10px">
       <span style="align-self: flex-start; font-size: 13px; font-weight: 600; color: #205C40; background: #EEF7EA; border: 1px solid #BCDDB2; border-radius: 999px; padding: 5px 12px">ThinkOS Home</span>
       <h3 style="font-size: 32px; line-height: 1.15">Smart home<span style="color: #43B02A">.</span></h3>
-      <p style="font-size: 16px; line-height: 1.6; color: #53565A">Is it bin night? Think Lid sensors put the answer on the kitchen hub, with a reward for wasting less.</p>
+      <p style="font-size: 16px; line-height: 1.6; color: #53565A">Is it bin night? ThinkLid sensors put the answer on the kitchen hub, with a reward for wasting less.</p>
     </div>
     <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px">
       <div style="background: #F4F5F4; border: 1px solid #E3E6E3; border-radius: 18px; padding: 20px; display: flex; flex-direction: column; gap: 10px">
@@ -131,30 +207,31 @@ p{margin:0}
     <div style="display: flex; flex-direction: column; gap: 10px">
       <span style="align-self: flex-start; font-size: 13px; font-weight: 600; color: #205C40; background: #EEF7EA; border: 1px solid #BCDDB2; border-radius: 999px; padding: 5px 12px">ThinkOS Office · AIRS</span>
       <h3 style="font-size: 32px; line-height: 1.15">Smart office<span style="color: #43B02A">.</span></h3>
-      <p style="font-size: 16px; line-height: 1.6; color: #53565A">Built around AIRS. [AIRS details from Len — page coming soon]</p>
+      <p style="font-size: 16px; line-height: 1.6; color: #53565A">AIRS checks every waste contractor invoice against ThinkLid data, and flags the charges that don't add up.</p>
     </div>
     <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px">
       <div style="background: #F4F5F4; border: 1px solid #E3E6E3; border-radius: 18px; padding: 20px; display: flex; flex-direction: column; gap: 10px">
-        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#205C40" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"></circle><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 3.5 6"></path></svg>
-        <span style="font-weight: 600; font-size: 15px">Occupancy</span>
-        <span style="font-size: 14px; line-height: 1.5; color: #53565A">Which rooms and desks are actually used.</span>
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#205C40" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l5 5v13H7zM14 3v5h5M10 13h6M10 17h6"/></svg>
+        <span style="font-weight: 600; font-size: 15px">Invoice matching</span>
+        <span style="font-size: 14px; line-height: 1.5; color: #53565A">Every lift checked against fill level.</span>
       </div>
       <div style="background: #F4F5F4; border: 1px solid #E3E6E3; border-radius: 18px; padding: 20px; display: flex; flex-direction: column; gap: 10px">
-        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#205C40" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"></path></svg>
-        <span style="font-weight: 600; font-size: 15px">Energy reporting</span>
-        <span style="font-size: 14px; line-height: 1.5; color: #53565A">Use and emissions by floor, for ESG reporting.</span>
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#205C40" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 2 20h20zM12 10v4M12 17h.01"/></svg>
+        <span style="font-weight: 600; font-size: 15px">Questionable charges</span>
+        <span style="font-size: 14px; line-height: 1.5; color: #53565A">Flagged with a confidence score.</span>
       </div>
       <div style="background: #F4F5F4; border: 1px solid #E3E6E3; border-radius: 18px; padding: 20px; display: flex; flex-direction: column; gap: 10px">
-        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#205C40" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>
-        <span style="font-weight: 600; font-size: 15px">Automated schedules</span>
-        <span style="font-size: 14px; line-height: 1.5; color: #53565A">Lights and power off when the floor empties.</span>
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#205C40" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8.5a15 15 0 0 1 20 0M5 12a10 10 0 0 1 14 0M8.5 15.5a5 5 0 0 1 7 0M12 19h.01"/></svg>
+        <span style="font-weight: 600; font-size: 15px">Missing data alerts</span>
+        <span style="font-size: 14px; line-height: 1.5; color: #53565A">Containers billed without a sensor.</span>
       </div>
       <div style="background: #F4F5F4; border: 1px solid #E3E6E3; border-radius: 18px; padding: 20px; display: flex; flex-direction: column; gap: 10px">
-        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#205C40" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0 5 5L21 13l-8 8-3-3 8-8-1.3-1.3a4 4 0 0 0-5-5zM3 21l4-4"></path></svg>
-        <span style="font-weight: 600; font-size: 15px">Maintenance jobs</span>
-        <span style="font-size: 14px; line-height: 1.5; color: #53565A">Faults become work orders automatically.</span>
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#205C40" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></svg>
+        <span style="font-weight: 600; font-size: 15px">Accounting export</span>
+        <span style="font-size: 14px; line-height: 1.5; color: #53565A">CSV and JSON for accounts review.</span>
       </div>
     </div>
+  <a href="smart-office.html" style="align-self: flex-start; border: 1px solid #205C40; color: #205C40; text-decoration: none; padding: 12px 20px; border-radius: 999px; font-weight: 500; font-size: 15px">Explore smart office</a>
   </div>
 </section>
 
